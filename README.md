@@ -1,11 +1,17 @@
 # Audio & Video Transcriber (Apify Actor)
 
+**Turns audio, video and podcast feeds into text, subtitles and transcript files. For anyone who needs transcripts without setting up a speech-to-text service.**
+
+Live on the Apify Store: [apify.com/tedock/transcribe-audio](https://apify.com/tedock/transcribe-audio)
+
+![Store page](assets/store-page.png)
+
+*Built by directing AI (Claude); I design, test and run it.*
+
 Speech to text for audio and video files and whole podcast feeds. You get text with timestamps, plus ready-made subtitles (SRT, VTT) and transcript files (TXT, Markdown). Runs the open-source Whisper speech model on Apify's servers, about 99 languages, no API key needed.
 
-**Try it on the Apify Store:** https://apify.com/tedock/transcribe-audio
 
 > This repo is a showcase of what the tool does. The code is not published here.
-> Built by directing AI (Claude); I design, test and run it.
 
 ## What it does
 
